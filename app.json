@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "name": "ToDo",
+    "slug": "todo-mobile-app",
+    "version": "1.0.2",
+    "orientation": "portrait",
+    "icon": "./assets/images/app-icon.png",
+    "scheme": "todomobileapp",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "buildNumber": "3"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#3B82F6",
+        "foregroundImage": "./assets/images/app-icon.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.adamrabi1234.todomobileapp",
+      "versionCode": 3
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/app-icon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#3B82F6",
+          "dark": {
+            "backgroundColor": "#0F172A"
+          }
+        }
+      ],
+      "@react-native-community/datetimepicker"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "cfcfc214-ab09-4079-80d8-2deac3e4890c"
+      }
+    }
+  }
+}
